@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · ColorDrop</title>
+  <meta name="description" content="ColorDrop support: quick start picking, developer formats, WCAG Contrast Lab, palettes and shades, themes, download availability, and how to get help.">
+  <meta name="theme-color" content="#f1f5ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070b15" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/colordrop-icon-256.png">
+  <link rel="stylesheet" href="liquid-glass.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient-field" aria-hidden="true">
+    <span class="orb orb-cobalt"></span>
+    <span class="orb orb-coral"></span>
+    <span class="orb orb-violet"></span>
+    <span class="orb orb-aqua"></span>
+    <span class="orb orb-coral-2"></span>
+    <span class="orb orb-cobalt-2"></span>
+  </div>
+
+  <header class="site-nav">
+    <nav class="nav-pill" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <img src="images/colordrop-icon-256.png" alt="" width="36" height="36">
+        <span>ColorDrop</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#formats">Formats</a></li>
+        <li><a href="support.html" aria-current="page">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+      <a class="nav-cta" href="#download" aria-label="Download ColorDrop for macOS">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+        <span><span class="nav-cta-long">Download for macOS</span><span class="nav-cta-short">Download</span></span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero wrap">
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Help &amp; guides</span>
+      <h1>ColorDrop support</h1>
+      <p class="lede">Quick start guides for picking, copying, contrast checks, palettes, themes, and availability.</p>
+    </section>
+
+    <section class="wrap" aria-label="Support content">
+      <article class="article-card">
+        <p class="meta">ColorDrop for macOS · Version 1.0</p>
+        <p>ColorDrop is a native macOS screen eyedropper, WCAG contrast lab, and color token studio for designers and frontend engineers. It samples any pixel on screen using Apple's <code>NSColorSampler</code> — no screen-recording permission is required.</p>
+
+        <h2>Pick your first color</h2>
+        <ol>
+          <li>Open ColorDrop and click <strong>Pick Color</strong> in the toolbar or Inspector.</li>
+          <li>Click any pixel on any connected display. The loupe follows your pointer and the sampled color appears in the Inspector.</li>
+          <li>Type a custom token name such as <code>brand</code>, then copy the format you need.</li>
+        </ol>
+        <p>Press <strong>Esc</strong> while sampling to cancel. The current color stays selected until you pick another one.</p>
+
+        <h2>Developer formats</h2>
+        <p>Each format updates live for the current color. HEX, RGB, HSL, and OKLCH are free; SwiftUI, NSColor, CSS variable, and Tailwind v4 <code>@theme</code> exports are part of Lifetime Pro.</p>
+        <ul>
+          <li><strong>HEX</strong> — <code>#E07A5F</code></li>
+          <li><strong>RGB</strong> — <code>rgb(224, 122, 95)</code></li>
+          <li><strong>HSL</strong> — <code>hsl(13, 68%, 63%)</code></li>
+          <li><strong>OKLCH</strong> — <code>oklch(68.78% 0.133 35.8)</code></li>
+          <li><strong>SwiftUI</strong> — <code>Color(red: 0.878, green: 0.478, blue: 0.373)</code></li>
+          <li><strong>CSS variable</strong> — <code>--color-brand: #E07A5F;</code></li>
+        </ul>
+
+        <h2>WCAG Contrast Lab</h2>
+        <p>Open the <strong>Contrast Lab</strong> tab to test the current color as foreground against a background color. ColorDrop shows the live contrast ratio, passes for AA Normal (4.5:1), AA Large (3.0:1), and AAA Normal (7.0:1), plus a live typography preview.</p>
+        <p>Use <strong>Swap</strong> to exchange foreground and background, and <strong>Fix Contrast</strong> to suggest the nearest accessible color that passes the selected target.</p>
+
+        <h2>Palettes, harmonies, and 50–950 shades</h2>
+        <p>Every sampled color is added to <strong>Recent Picks</strong>, which keeps up to 24 colors locally. Open <strong>Palettes &amp; Shades</strong> to see Complementary, Analogous, and Triadic harmonies and a 50–950 tonal shade ramp for the current color.</p>
+        <p>Save up to 5 palettes for free. Lifetime Pro unlocks unlimited palettes and exports the full 50–950 ramp as Tailwind v4 <code>@theme</code>, CSS <code>:root</code>, SwiftUI, or JSON tokens.</p>
+
+        <h2>Menu bar and themes</h2>
+        <p>The ColorDrop menu bar item opens a compact popover with the current swatch, quick format copy actions, recent picks, and a shortcut back to the workspace. In the workspace sidebar you can switch between six Ontide themes — Morning Peach, Mist Blue, Sunset Glow, Emerald Dew, Lavender Haze, and Warm Ink — each with light and dark palettes.</p>
+
+        <h2 id="download">Download &amp; availability</h2>
+        <p>ColorDrop requires <strong>macOS 14.0 or later</strong>. The app is a free download with optional <strong>ColorDrop Lifetime Pro</strong> at <strong>$9.99 one-time</strong> (Family Shareable, no subscriptions). Lifetime Pro unlocks unlimited palettes, SwiftUI/CSS/Tailwind v4 exports, and the 50–950 shade ramp export.</p>
+        <div class="note-box">
+          <p>Need the current Mac App Store listing, a receipt question, or help with a purchase? Email <a href="mailto:support@ontide.dev?subject=ColorDrop%20support">support@ontide.dev</a> with your macOS version and a short description. Include screenshots only if they contain no private content.</p>
+        </div>
+
+        <h2>Permissions and privacy</h2>
+        <p>ColorDrop uses Apple's native sampler, so it does not ask for Screen Recording access. Colors you copy are written to the macOS clipboard; other apps may read or sync the clipboard according to your system settings. Picks, palettes, and preferences stay in local app-sandboxed storage.</p>
+        <hr>
+        <p>ColorDrop is designed and built by Ontide for macOS. Questions about data handling? <a href="privacy.html">Read the privacy policy</a>.</p>
+      </article>
+      <p class="article-footnote">Ready to see every format at a glance? <a href="index.html#formats">Explore the developer formats</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-card">
+      <a class="footer-brand" href="index.html">
+        <img src="images/colordrop-icon-256.png" alt="" width="36" height="36">
+        <span>ColorDrop<small>Liquid Glass color studio for Mac</small></span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#formats">Formats</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="mailto:support@ontide.dev">Email</a></li>
+      </ul>
+      <div class="footer-legal">
+        <span>© 2026 Ontide · ColorDrop for macOS 14+</span>
+        <span>100% local · Zero tracking · One-time Pro</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

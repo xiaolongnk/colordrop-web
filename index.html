@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ColorDrop — Pick any pixel. Copy ready code.</title>
+  <meta name="description" content="ColorDrop is a native macOS screen eyedropper, WCAG contrast lab, and token studio. Sample any pixel, copy HEX, RGB, HSL, SwiftUI, CSS, and OKLCH — 100% local.">
+  <meta name="theme-color" content="#f1f5ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070b15" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="ColorDrop — Pick any pixel. Copy ready code.">
+  <meta property="og:description" content="A native macOS eyedropper, WCAG contrast lab, and token studio — 100% local.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://colordrop.ontide.dev/">
+  <meta property="og:image" content="https://colordrop.ontide.dev/images/colordrop-icon.png">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/colordrop-icon-256.png">
+  <link rel="stylesheet" href="liquid-glass.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="ambient-field" aria-hidden="true">
+    <span class="orb orb-cobalt"></span>
+    <span class="orb orb-coral"></span>
+    <span class="orb orb-violet"></span>
+    <span class="orb orb-aqua"></span>
+    <span class="orb orb-coral-2"></span>
+    <span class="orb orb-cobalt-2"></span>
+  </div>
+
+  <header class="site-nav">
+    <nav class="nav-pill" aria-label="Primary">
+      <a class="brand" href="index.html" aria-current="page">
+        <img src="images/colordrop-icon-256.png" alt="" width="36" height="36">
+        <span>ColorDrop</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#formats">Formats</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+      </ul>
+      <a class="nav-cta" href="support.html#download" aria-label="Download ColorDrop for macOS">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+        <span><span class="nav-cta-long">Download for macOS</span><span class="nav-cta-short">Download</span></span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-aura" aria-hidden="true">
+        <span class="ha-coral"></span>
+        <span class="ha-violet"></span>
+        <span class="ha-cobalt"></span>
+        <span class="ha-aqua"></span>
+      </div>
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Version 1.0 · Built for macOS 14+</span>
+      <span class="icon-plinth">
+        <img class="hero-icon" src="images/colordrop-icon-256.png" alt="ColorDrop Liquid Glass app icon" width="68" height="68" fetchpriority="high">
+      </span>
+      <h1 id="hero-title">Pick any pixel. <span class="grad">Copy ready code.</span></h1>
+      <p class="hero-sub">A native macOS eyedropper, WCAG contrast lab, and token studio — 100% local, zero subscriptions.</p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="support.html#download">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+          Download for macOS
+        </a>
+        <a class="btn btn-secondary" href="#formats">Explore the formats</a>
+      </div>
+
+      <ul class="trust-row" aria-label="Product promises">
+        <li>Native NSColorSampler</li>
+        <li>No screen-recording prompt</li>
+        <li>$9.99 one-time Pro</li>
+        <li>100% local &amp; private</li>
+      </ul>
+
+      <div class="showcase" role="img" aria-label="ColorDrop Studio mockup showing a #E07A5F coral swatch with a precision magnifier loupe, live HEX, RGB, HSL, SwiftUI, CSS, and OKLCH format cards, and a Recent Picks color strip.">
+        <span class="showcase-badge"><span class="dot" aria-hidden="true"></span>Native NSColorSampler · Sandboxed</span>
+        <div class="app-window">
+          <aside class="app-sidebar">
+            <div class="traffic"><i></i><i></i><i></i></div>
+            <div class="side-brand">
+              <span class="side-brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5"/><path d="M13 6 4.5 14.5a2.1 2.1 0 0 0-.6 1.5V19h3a2.1 2.1 0 0 0 1.5-.6L17 10z"/><path d="M11 20h8"/></svg>
+              </span>
+              <div><strong>ColorDrop</strong><small>Morning Peach</small></div>
+            </div>
+            <div class="side-tabs">
+              <span class="side-tab active">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 4.5 5 5"/><path d="M13 6 4.5 14.5a2.1 2.1 0 0 0-.6 1.5V19h3a2.1 2.1 0 0 0 1.5-.6L17 10z"/><path d="M11 20h8"/></svg>
+                Inspector
+              </span>
+              <span class="side-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/></svg>
+                Contrast Lab
+              </span>
+              <span class="side-tab">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2.2-.9 2.2-1.9 0-1-.6-1.8-.6-2.5 0-.9.7-1.6 1.8-1.6H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8Z"/><circle cx="8" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="11.5" cy="7.5" r="1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="9" r="1" fill="currentColor" stroke="none"/></svg>
+                Palettes &amp; Shades
+              </span>
+            </div>
+            <div class="side-footer">
+              <span class="side-theme-label">ONTIDE THEME</span>
+              <div class="theme-swatches">
+                <span class="theme-dot t1 selected"></span>
+                <span class="theme-dot t2"></span>
+                <span class="theme-dot t3"></span>
+                <span class="theme-dot t4"></span>
+                <span class="theme-dot t5"></span>
+                <span class="theme-dot t6"></span>
+              </div>
+              <div class="pro-pill">Unlock Lifetime Pro</div>
+            </div>
+          </aside>
+
+          <div class="app-main">
+            <div class="window-topbar">
+              <span class="top-traffic traffic"><i></i><i></i><i></i></span>
+              <span class="topbar-title">ColorDrop</span>
+              <span class="topbar-actions">
+                <span class="icon-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5"/><path d="M13 6 4.5 14.5a2.1 2.1 0 0 0-.6 1.5V19h3a2.1 2.1 0 0 0 1.5-.6L17 10z"/><path d="M11 20h8"/></svg></span>
+                <span class="icon-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg></span>
+              </span>
+            </div>
+
+            <div class="studio-content">
+              <div class="studio-identity">
+                <div class="swatch-wrap">
+                  <div class="swatch-tile"></div>
+                  <div class="loupe"></div>
+                </div>
+                <div class="color-meta">
+                  <div class="hex-row">
+                    <span class="hex-input">#E07A5F</span>
+                    <span class="token-chip">brand</span>
+                  </div>
+                  <div class="color-sub"><span>OKLCH <strong>68.78%</strong> · C 0.133 · H 35.8°</span><span class="cs-sep" aria-hidden="true">|</span><span>HSL 13° 68% 63%</span></div>
+                  <div class="color-actions">
+                    <span class="mini-btn primary">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 4.5 5 5"/><path d="M13 6 4.5 14.5a2.1 2.1 0 0 0-.6 1.5V19h3a2.1 2.1 0 0 0 1.5-.6L17 10z"/></svg>
+                      Pick Color
+                    </span>
+                    <span class="mini-btn">Copy HEX</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="subsection-title">Developer Formats <small>1-click copy</small></div>
+              <div class="mock-formats">
+                <div class="fmt-card">
+                  <div class="fmt-body"><span class="fmt-label">HEX</span><span class="fmt-value">#E07A5F</span></div>
+                  <span class="copy-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg></span>
+                </div>
+                <div class="fmt-card">
+                  <div class="fmt-body"><span class="fmt-label">RGB</span><span class="fmt-value">rgb(224, 122, 95)</span></div>
+                  <span class="copy-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg></span>
+                </div>
+                <div class="fmt-card">
+                  <div class="fmt-body"><span class="fmt-label">HSL</span><span class="fmt-value">hsl(13, 68%, 63%)</span></div>
+                  <span class="copy-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg></span>
+                </div>
+                <div class="fmt-card">
+                  <div class="fmt-body"><span class="fmt-label">SwiftUI</span><span class="fmt-value">Color(red: 0.878, green: 0.478, blue: 0.373)</span></div>
+                  <span class="copy-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg></span>
+                </div>
+                <div class="fmt-card fmt-card--copied">
+                  <div class="fmt-body"><span class="fmt-label">CSS Variable</span><span class="fmt-value">--color-brand: #E07A5F;</span></div>
+                  <span class="copy-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.2 4.2L19 7"/></svg></span>
+                </div>
+                <div class="fmt-card">
+                  <div class="fmt-body"><span class="fmt-label">OKLCH</span><span class="fmt-value">oklch(68.78% 0.133 35.8)</span></div>
+                  <span class="copy-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg></span>
+                </div>
+              </div>
+
+              <div class="subsection-title">Recent Picks <small>24 colors stay local</small></div>
+              <div class="recent-bar">
+                <span class="pick active"><span class="pick-dot" style="background:#E07A5F"></span>#E07A5F</span>
+                <span class="pick"><span class="pick-dot" style="background:#3D405B"></span>#3D405B</span>
+                <span class="pick"><span class="pick-dot" style="background:#5E8B7E"></span>#5E8B7E</span>
+                <span class="pick"><span class="pick-dot" style="background:#F2CC8F"></span>#F2CC8F</span>
+                <span class="pick"><span class="pick-dot" style="background:#2B6291"></span>#2B6291</span>
+                <span class="pick"><span class="pick-dot" style="background:#F91880"></span>#F91880</span>
+                <span class="pick more">+18 more</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="format-rail wrap" id="formats" aria-labelledby="formats-title">
+      <div class="format-rail-card">
+        <div>
+          <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Developer formats</span>
+          <h2 id="formats-title">One pixel, six developer formats.</h2>
+          <p>Copy production-ready values and tokens in the exact syntax your stack expects — with your own token name.</p>
+        </div>
+        <div class="format-chips">
+          <div class="format-chip"><span>HEX</span><code>#E07A5F</code></div>
+          <div class="format-chip"><span>RGB</span><code>rgb(224, 122, 95)</code></div>
+          <div class="format-chip"><span>HSL</span><code>hsl(13, 68%, 63%)</code></div>
+          <div class="format-chip"><span>SwiftUI</span><code>Color(red: 0.878, green: 0.478, blue: 0.373)</code></div>
+          <div class="format-chip"><span>CSS</span><code>--color-brand: #E07A5F;</code></div>
+          <div class="format-chip"><span>OKLCH</span><code>oklch(68.78% 0.133 35.8)</code></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bento wrap" id="features" aria-labelledby="features-title">
+      <div class="section-aura" aria-hidden="true">
+        <span class="ba-cobalt"></span>
+        <span class="ba-coral"></span>
+        <span class="ba-violet"></span>
+        <span class="ba-aqua"></span>
+        <span class="ba-peach"></span>
+        <span class="ba-cobalt-2"></span>
+      </div>
+      <div class="section-head">
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>Craft breakthroughs</span>
+        <h2 id="features-title">Color, handled with precision.</h2>
+        <p>Six focused tools that turn any pixel into production-ready tokens — all native, all local.</p>
+      </div>
+
+      <div class="bento">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m16.2 16.2 4.3 4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </span>
+          <h3>Pixel-Accurate Magnifier Eyedropper</h3>
+          <p>Sample any pixel on any display with Apple's native NSColorSampler. No screen-recording permission prompt — just a crisp loupe and an instant pick.</p>
+          <div class="visual">
+            <div class="visual-panel magnifier-panel" aria-hidden="true">
+              <span class="eyedropper-path">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5"/><path d="M13 6 4.5 14.5a2.1 2.1 0 0 0-.6 1.5V19h3a2.1 2.1 0 0 0 1.5-.6L17 10z"/></svg>
+                #E07A5F
+              </span>
+              <div class="magnifier-lens"></div>
+              <span class="lens-sample">rgb(224, 122, 95)</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg>
+          </span>
+          <h3>Instant Multi-Format Copy</h3>
+          <p>HEX, RGB, HSL, SwiftUI, CSS, and OKLCH — one click copies production-ready code with your own token name, ready to paste into any codebase.</p>
+          <div class="visual">
+            <div class="visual-panel formats-panel" aria-hidden="true">
+              <div class="mini-format-row copied"><span>HEX</span><code>#E07A5F</code><em>Copied</em></div>
+              <div class="mini-format-row"><span>SwiftUI</span><code>Color(red: 0.878, green: 0.478, blue: 0.373)</code></div>
+              <div class="mini-format-row"><span>CSS</span><code>--color-brand: #E07A5F;</code></div>
+              <div class="mini-format-row"><span>OKLCH</span><code>oklch(68.78% 0.133 35.8)</code></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="15" rx="3"/><path d="M8 4v15"/><path d="M12 9h5"/><path d="M12 13h4"/></svg>
+          </span>
+          <h3>True macOS Liquid Glass Studio</h3>
+          <p>A native SwiftUI workspace with luminous frosted surfaces, six Ontide themes, and a warm editorial canvas crafted for macOS 14 and later.</p>
+          <div class="visual">
+            <div class="visual-panel studio-panel" aria-hidden="true">
+              <div class="mini-glass-window">
+                <div class="mini-glass-head"><i></i>ColorDrop · Morning Peach</div>
+                <div class="mini-glass-themes">
+                  <i></i><i></i><i></i><i></i><i></i><i></i>
+                  <strong>6 Ontide themes</strong>
+                </div>
+                <div class="mini-glass-copy">Frosted sidebar, specular borders, and luminous glass cards over a live color canvas.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2.2-.9 2.2-1.9 0-1-.6-1.8-.6-2.5 0-.9.7-1.6 1.8-1.6H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8Z"/><circle cx="8" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="11.5" cy="7.5" r="1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="9" r="1" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <h3>Persistent Recent Picks &amp; Palettes</h3>
+          <p>Every pick lands in a 24-color history. Save palettes, generate 50–950 tonal ramps and harmonies, and pick up exactly where you left off.</p>
+          <div class="visual">
+            <div class="visual-panel palette-panel" aria-hidden="true">
+              <div class="palette-head"><span>Ontide Peach</span><span>Saved Palette</span></div>
+              <div class="palette-swatches">
+                <span class="palette-swatch" style="background:#FFE6D5"></span>
+                <span class="palette-swatch" style="background:#E07A5F"></span>
+                <span class="palette-swatch" style="background:#2D1F1B"></span>
+                <span class="palette-swatch" style="background:#F2CC8F"></span>
+              </div>
+              <div class="ramp"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="palette-picks">
+                <span>Recent Picks</span>
+                <i style="background:#E07A5F"></i><i style="background:#3D405B"></i><i style="background:#5E8B7E"></i><i style="background:#F2CC8F"></i><i style="background:#2B6291"></i><i style="background:#F91880"></i>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="3.5"/><path d="M6.5 10.5h.01"/><path d="M10 10.5h.01"/><path d="M13.5 10.5h.01"/><path d="M17 10.5h.01"/><path d="M7 14.5h10"/></svg>
+          </span>
+          <h3>Global Shortcut &amp; Menu Bar Speed</h3>
+          <p>Keep ColorDrop one click away in the menu bar. Pop open the picker, copy a format, and jump straight back to your canvas — no window hunting.</p>
+          <div class="visual">
+            <div class="visual-panel speed-panel" aria-hidden="true">
+              <div class="menubar-mock">
+                <span class="mb-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5"/><path d="M13 6 4.5 14.5a2.1 2.1 0 0 0-.6 1.5V19h3a2.1 2.1 0 0 0 1.5-.6L17 10z"/></svg></span>
+                <span>ColorDrop</span>
+                <span class="mb-spacer"></span>
+                <span class="mb-dots"><i></i><i></i><i></i></span>
+              </div>
+              <div class="menubar-popover">
+                <span class="mp-swatch"></span>
+                <span class="mp-meta"><strong>#E07A5F</strong><span>oklch(68.78% 0.133 35.8)</span></span>
+                <span class="mp-pick">Pick Color</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 2.9 8.2 7 10 4.1-1.8 7-5.6 7-10V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>
+          </span>
+          <h3>100% Local &amp; Private (Zero Tracking)</h3>
+          <p>No accounts, no analytics, no cloud upload. Picks, palettes, and settings stay in app-sandboxed UserDefaults on your Mac — yours alone.</p>
+          <div class="visual">
+            <div class="visual-panel privacy-panel" aria-hidden="true">
+              <span class="shield-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 2.9 8.2 7 10 4.1-1.8 7-5.6 7-10V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>
+              </span>
+              <span class="privacy-badges">
+                <span class="chip">0 tracking</span>
+                <span class="chip">0 accounts</span>
+                <span class="chip">App Sandbox</span>
+                <span class="chip">On-device only</span>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="closing-title">
+      <div class="cta-band" id="download">
+        <img src="images/colordrop-icon-256.png" alt="" width="58" height="58">
+        <h2 id="closing-title">Pick your next color.</h2>
+        <p>ColorDrop is a free download for macOS 14+ with a $9.99 one-time Lifetime Pro unlock. No subscriptions, ever.</p>
+        <ul class="cta-meta" aria-label="Pricing and requirements">
+          <li>macOS 14.0+</li>
+          <li>App Sandbox</li>
+          <li>$9.99 Lifetime Pro</li>
+          <li>Family Shareable</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="support.html#download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 19h14"/></svg>
+            Download for macOS
+          </a>
+          <a class="btn btn-secondary" href="support.html">Read the quick start</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-card">
+      <a class="footer-brand" href="index.html">
+        <img src="images/colordrop-icon-256.png" alt="" width="36" height="36">
+        <span>ColorDrop<small>Liquid Glass color studio for Mac</small></span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#formats">Formats</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="mailto:support@ontide.dev">Email</a></li>
+      </ul>
+      <div class="footer-legal">
+        <span>© 2026 Ontide · ColorDrop for macOS 14+</span>
+        <span>100% local · Zero tracking · One-time Pro</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
